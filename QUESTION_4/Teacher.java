@@ -1,4 +1,4 @@
-package question4;
+package QUESTION_4;
 
 /**
  * Write a description of class Teacher here.

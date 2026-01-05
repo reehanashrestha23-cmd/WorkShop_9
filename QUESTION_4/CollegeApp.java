@@ -1,4 +1,4 @@
-package question4;
+package QUESTION_4;
 
 /**
  * Write a description of class CollegeApp here.
@@ -8,8 +8,8 @@ package question4;
  */
 public class CollegeApp {
     public static void main(String[] args) {
-        Teacher teacher = new Teacher(1, "Ramesh", 40000, "Maths", 20000);
-        Staff staff = new Staff(2, "Suresh", 25000, 160, 200);
+        Teacher teacher = new Teacher(31, "Sanjay", 52000, "Science", 25000);
+        Staff staff = new Staff(32, "Meena", 30000, 170, 250);
 
         System.out.println("College Name: " + Person.collegeName);
         System.out.println("\n--- Teacher Details ---");

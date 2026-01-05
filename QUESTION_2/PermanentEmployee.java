@@ -1,4 +1,4 @@
-package question2;
+package QUESTION_2;
 
 /**
  * Write a description of class PermanentEmployee here.

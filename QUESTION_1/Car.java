@@ -1,4 +1,4 @@
-package question1;
+package QUESTION_1;
 
 
 /**
@@ -26,7 +26,7 @@ public class Car extends Vehicle {
 
     public double calculateFinalPrice() {
         double tax = super.calculateTax();
-        double luxuryCharge = (super.getBasePrice() + tax) * 0.05;
-        return super.getBasePrice() + tax + luxuryCharge;
+        double luxury_Charge = (super.getBasePrice() + tax) * 0.05;
+        return super.getBasePrice() + tax + luxury_Charge;
     }
 }

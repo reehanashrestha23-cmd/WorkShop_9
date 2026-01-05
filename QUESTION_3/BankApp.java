@@ -1,4 +1,4 @@
-package question3;
+package QUESTION_3;
 
 /**
  * Write a description of class BankApp here.
@@ -8,8 +8,8 @@ package question3;
  */
 public class BankApp {
     public static void main(String[] args) {
-        SavingAccount sa = new SavingAccount(101, "Hari", 10000, 5.0);
-        CurrentAccount ca = new CurrentAccount(102, "Gita", 5000, 2000);
+        SavingAccount sa = new SavingAccount(201, "Prakash", 18000, 6.5);
+        CurrentAccount ca = new CurrentAccount(202, "Manisha", 8000, 2500);
 
         System.out.println("--- Saving Account Operations ---");
         sa.deposit(2000);

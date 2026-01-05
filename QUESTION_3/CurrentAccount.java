@@ -1,4 +1,4 @@
-package question3;
+package QUESTION_3;
 
 /**
  * Write a description of class CurrentAccount here.

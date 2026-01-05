@@ -1,4 +1,4 @@
-package question2;
+package QUESTION_2;
 
 /**
  * Write a description of class Payroll here.
@@ -8,8 +8,8 @@ package question2;
  */
 public class Payroll {
     public static void main(String[] args) {
-        PermanentEmployee pe = new PermanentEmployee(1, "Sita", 30000, 8000, 5000);
-        ContractEmployee ce = new ContractEmployee(2, "Ram", 1000, 22);
+        PermanentEmployee pe = new PermanentEmployee(11, "Anita", 42000, 9000, 6000);
+        ContractEmployee ce = new ContractEmployee(22, "Sunil", 1500, 25);
 
         System.out.println("--- Permanent Employee Details ---");
         pe.displayEmployee();

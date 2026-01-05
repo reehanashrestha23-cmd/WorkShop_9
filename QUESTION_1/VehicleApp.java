@@ -1,4 +1,4 @@
-package question1;
+package QUESTION_1;
 
 /**
  * Write a description of class VehicleApp here.
@@ -8,8 +8,8 @@ package question1;
  */
 public class VehicleApp {
     public static void main(String[] args) {
-        Car car = new Car(1, "Toyota", 2000000, 4, "Petrol");
-        Bike bike = new Bike(2, "Honda", 150000, 150);
+        Car car = new Car(10, "Ford", 3500000, 2, "Diesel");
+        Bike bike = new Bike(20, "Yamaha", 220000, 200);
 
         System.out.println("--- Car Details ---");
         car.displayVehicleInfo();

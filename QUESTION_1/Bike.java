@@ -1,4 +1,4 @@
-package question1;
+package QUESTION_1;
 
 
 /**
@@ -8,16 +8,16 @@ package question1;
  * @version (a version number or a date)
  */
 public class Bike extends Vehicle {
-    private int engineCapacity;
+    private int enginePower;
 
-    public Bike(int vehicleId, String brand, double basePrice, int engineCapacity) {
+    public Bike(int vehicleId, String brand, double basePrice, int enginePower) {
         super(vehicleId, brand, basePrice);
-        this.engineCapacity = engineCapacity;
+        this.enginePower = enginePower;
     }
 
     public void displayVehicleInfo() {
         super.displayVehicleInfo();
-        System.out.println("Engine Capacity: " + engineCapacity + " cc");
+        System.out.println("Engine Capacity: " + enginePower + " cc");
     }
 
     public double calculateFinalPrice() {
